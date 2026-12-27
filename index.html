@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nithin M N — AI Systems Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Nithin M N — AI Systems Engineer & Senior Officer of Technology & Innovation at Learning Links Foundation, architecting hands-on innovation labs and mentoring next-generation builders across Robotics, Machine Learning, AI, Programming, AutoCAD, and 3D Printing."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="preload" as="image" href="frames/ezgif-frame-001.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Glowing scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Fixed full-viewport scroll animation canvas -->
+  <div class="sequence-stage" aria-hidden="true">
+    <canvas class="sequence-canvas" id="sequenceCanvas"></canvas>
+  </div>
+
+  <!-- Sticky Translucent Top Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo">Nithin M N</a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#stats" class="nav-link">About</a>
+        <a href="#pillars" class="nav-link">Stack</a>
+        <a href="#contact" class="pill-btn pill-btn--light">
+          <span class="pill-btn__label">Get in touch</span>
+          <span class="pill-btn__icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-content" id="pageContent">
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-main">
+          <div class="hero-left">
+            <p class="hero-eyebrow">Hey, I'm Nithin M N</p>
+            <h1 class="hero-title">
+              AI Systems<br />Engineer
+            </h1>
+            <div class="hero-actions">
+              <a href="#projects" class="pill-btn pill-btn--accent">
+                <span class="pill-btn__label">Explore Projects</span>
+                <span class="pill-btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <h2 class="hero-subhead">
+              Senior Officer,<br />Technology &amp; Innovation.
+            </h2>
+            <p class="hero-caption">
+              Learning Links Foundation · Bangalore.<br />Architecting innovation labs &amp; mentoring builders in Robotics, AI, ML, AutoCAD &amp; 3D Printing.
+            </p>
+          </div>
+        </div>
+
+        <ol class="services-row" aria-label="Core engineering pillars">
+          <li class="service-item" role="button" tabindex="0" data-target-pillar="pillar-01" aria-label="Jump to Agentic AI & LLMs pillar card">
+            <span class="service-num">#01</span>
+            <span class="service-label">Agentic AI &amp; LLMs</span>
+          </li>
+          <li class="service-item" role="button" tabindex="0" data-target-pillar="pillar-02" aria-label="Jump to Computer Vision & NLP pillar card">
+            <span class="service-num">#02</span>
+            <span class="service-label">Computer Vision &amp; NLP</span>
+          </li>
+          <li class="service-item" role="button" tabindex="0" data-target-pillar="pillar-03" aria-label="Jump to Data Analytics & BI pillar card">
+            <span class="service-num">#03</span>
+            <span class="service-label">Data Analytics &amp; BI</span>
+          </li>
+          <li class="service-item" role="button" tabindex="0" data-target-pillar="pillar-04" aria-label="Jump to Full-Stack AI Systems pillar card">
+            <span class="service-num">#04</span>
+            <span class="service-label">Full-Stack AI Systems</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 2. Experience & Credentials Logo Strip -->
+    <section class="trusted-strip" id="about" aria-label="Experience and credentials">
+      <div class="container">
+        <div class="trusted-bar glass-panel">
+          <p class="trusted-caption">
+            Experience &amp;<br />Credentials
+          </p>
+
+          <ul class="brand-list brand-list--logos">
+            <li
+              class="brand-item brand-item--logo"
+              role="button"
+              tabindex="0"
+              data-exp="llf"
+              aria-label="View experience brief for Learning Links Foundation"
+              data-tooltip="Senior Officer, Technology & Innovation at Learning Links Foundation — Present"
+            >
+              <img
+                src="assets/logos/learning-links.png"
+                alt="Learning Links Foundation"
+                class="org-logo org-logo--llf"
+                loading="lazy"
+              />
+            </li>
+            <li
+              class="brand-item brand-item--logo"
+              role="button"
+              tabindex="0"
+              data-exp="vidrava"
+              aria-label="View experience brief for Vidrava Technologies"
+              data-tooltip="Data Analyst Intern — Vidrava Technologies Pvt Ltd"
+            >
+              <img
+                src="assets/logos/vidrava.png"
+                alt="Vidrava Technologies Pvt Ltd"
+                class="org-logo org-logo--vidrava"
+                loading="lazy"
+              />
+            </li>
+            <li
+              class="brand-item brand-item--logo brand-item--emblem"
+              role="button"
+              tabindex="0"
+              data-exp="topper"
+              aria-label="View experience brief for Topper IAS Innovation Hub"
+              data-tooltip="Generative AI Intern — Topper IAS Innovation Hub"
+            >
+              <img
+                src="assets/logos/topper-ias.png"
+                alt="Topper IAS Innovation Hub"
+                class="org-logo org-logo--topper"
+                loading="lazy"
+              />
+              <span class="org-emblem-label">Topper IAS<br />Innovation Hub</span>
+            </li>
+            <li
+              class="brand-item brand-item--logo"
+              role="button"
+              tabindex="0"
+              data-exp="mvjce"
+              aria-label="View credential brief for MVJ College of Engineering"
+              data-tooltip="B.E. Computer Science & Engineering, 2022–2026 (CGPA 7.98)"
+            >
+              <img
+                src="assets/logos/mvjce.png"
+                alt="MVJ College of Engineering"
+                class="org-logo org-logo--mvj"
+                loading="lazy"
+              />
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected Work (Projects) -->
+    <section class="section projects-section" id="projects">
+      <div class="container section-inner">
+        <div class="section-header-split">
+          <div class="section-header-left">
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title">
+              Building Intelligent<br />Systems That Create <em class="serif-accent">Impact</em>
+            </h2>
+          </div>
+
+          <div class="section-header-right">
+            <p class="section-lead">
+              From real-time assistive computer vision to executive Power BI dashboards — click any project to explore its problem, architecture, and impact.
+            </p>
+            <div class="projects-cta-row">
+              <p class="projects-note">
+                Bangalore, India<br />
+                <a href="mailto:mnnithin388@gmail.com">mnnithin388@gmail.com</a>
+              </p>
+              <a href="#contact" class="pill-btn pill-btn--accent">
+                <span class="pill-btn__label">Get in touch</span>
+                <span class="pill-btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-grid">
+          <article
+            class="showcase-card"
+            role="button"
+            tabindex="0"
+            data-project="navisonic"
+            aria-label="Open case study for NAVISONIC"
+          >
+            <img src="assets/work-navisonic.jpg" alt="NAVISONIC — AI-based assistive vision web app running on a smartphone" loading="lazy" />
+            <div class="showcase-caption">
+              <span class="showcase-kicker">Published · YOLOv5s · Cohere command-r7b</span>
+              <h3 class="showcase-title">NAVISONIC</h3>
+              <p class="showcase-desc">Voice-driven accessibility platform with real-time obstacle detection, OCR summarization, face recognition &amp; GPS guidance.</p>
+              <span class="showcase-action">View case study →</span>
+            </div>
+          </article>
+
+          <article
+            class="showcase-card"
+            role="button"
+            tabindex="0"
+            data-project="healthcare"
+            aria-label="Open case study for Healthcare AI"
+          >
+            <img src="assets/work-healthcare.jpg" alt="AI-Based Healthcare Diagnostic System running on smartphone alongside stethoscope" loading="lazy" />
+            <div class="showcase-caption">
+              <span class="showcase-kicker">Python · Node.js · ML Classification</span>
+              <h3 class="showcase-title">Healthcare AI</h3>
+              <p class="showcase-desc">Symptom-based disease prediction engine with intelligent doctor recommendations and integrated appointment scheduling.</p>
+              <span class="showcase-action">View case study →</span>
+            </div>
+          </article>
+
+          <article
+            class="showcase-card"
+            role="button"
+            tabindex="0"
+            data-project="analytics"
+            aria-label="Open case study for HR & Sales BI"
+          >
+            <img src="assets/work-analytics.jpg" alt="HR and Sales Analytics Power BI executive dashboards on laptop" loading="lazy" />
+            <div class="showcase-caption">
+              <span class="showcase-kicker">SQL · Power BI · Python · Excel</span>
+              <h3 class="showcase-title">HR &amp; Sales BI</h3>
+              <p class="showcase-desc">Executive dashboards analyzing 1,470+ workforce records, attrition trends, and monthly revenue KPIs for planning.</p>
+              <span class="showcase-action">View case study →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Research Publication -->
+    <section class="section research-section" id="research" aria-label="Featured research publication">
+      <div class="container section-inner">
+        <div class="research-header">
+          <p class="section-eyebrow">Featured Research Publication</p>
+          <h2 class="section-title section-title--md">
+            Peer-Reviewed <em class="serif-accent">Innovation</em>
+          </h2>
+        </div>
+
+        <div class="publication-grid">
+          <div class="glass-card publication-card">
+            <p class="publication-eyebrow">Paper ID: JOT-8475 · Journal of Technology</p>
+            <h3 class="publication-title">
+              AI Powered Accessibility Tool For The Visually Impaired (Navisonic)
+            </h3>
+            <p class="publication-meta">
+              Vol. 13, Issue 12 · December 2025 · UGC-CARE Approved Group-2 · ISO 7021-2008 Certified · ISSN 10123407 · Impact Factor 5.1
+            </p>
+            <ul class="publication-highlights">
+              <li>
+                <span class="accent-dot" aria-hidden="true"></span>
+                <span>Built a real-time <strong>YOLOv5s</strong> object detection pipeline for accurate obstacle avoidance.</span>
+              </li>
+              <li>
+                <span class="accent-dot" aria-hidden="true"></span>
+                <span>Integrated Cohere's <strong>command-r7b</strong> model for intelligent OCR document summarization.</span>
+              </li>
+              <li>
+                <span class="accent-dot" aria-hidden="true"></span>
+                <span>Developed a <strong>Flask</strong> backend to process voice commands and trigger intuitive audio feedback.</span>
+              </li>
+            </ul>
+            <div class="publication-benchmarks" aria-label="Published paper benchmarks">
+              <div class="benchmark-item">
+                <span class="benchmark-value">94%</span>
+                <span class="benchmark-label">OCR Accuracy (Well-lit)</span>
+              </div>
+              <div class="benchmark-item">
+                <span class="benchmark-value">92%</span>
+                <span class="benchmark-label">YOLOv5s Indoor (80–120ms)</span>
+              </div>
+              <div class="benchmark-item">
+                <span class="benchmark-value">96%</span>
+                <span class="benchmark-label">Face Recognition (Front)</span>
+              </div>
+              <div class="benchmark-item">
+                <span class="benchmark-value">1.2s</span>
+                <span class="benchmark-label">GPS Lock (GraphHopper)</span>
+              </div>
+            </div>
+            <div class="publication-footer">
+              <p class="publication-author">
+                Authored by <strong>Nithin M N</strong> · Dept. of CSE, MVJ College of Engineering, Bengaluru
+              </p>
+            </div>
+          </div>
+
+          <div class="publication-right-col">
+            <p class="publication-role-badge">
+              Senior Officer, Technology &amp; Innovation at Learning Links Foundation
+            </p>
+            <div class="glass-card cert-preview-card">
+              <button
+                type="button"
+                class="publication-cert-btn"
+                id="openCertBtn"
+                aria-label="View full Journal of Technology publication certificate"
+              >
+                <img
+                  src="assets/navisonic-certificate.jpg"
+                  alt="Journal of Technology Certificate of Publication for Navisonic — Paper ID JOT-8475"
+                  class="publication-cert-img"
+                  loading="lazy"
+                />
+              </button>
+              <div class="cert-card-meta">
+                <span class="cert-card-caption">Certificate of Publication</span>
+                <button type="button" class="pill-btn pill-btn--accent" id="openCertTextBtn">
+                  <span class="pill-btn__label">View Certificate</span>
+                  <span class="pill-btn__icon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none">
+                      <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Impact Metrics & About -->
+    <section class="section stats-about-section" id="stats" aria-label="Impact metrics and about">
+      <div class="container section-inner">
+        <div class="section-header-split section-header-split--compact">
+          <div>
+            <p class="section-eyebrow">About &amp; Impact</p>
+            <h2 class="section-title section-title--md">
+              Engineering With <em class="serif-accent">Purpose</em>
+            </h2>
+          </div>
+
+          <div class="stats-socials" aria-label="Direct contact and social links">
+            <a href="mailto:mnnithin388@gmail.com" class="social-dot social-dot--active" aria-label="Email mnnithin388@gmail.com" title="Email mnnithin388@gmail.com">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M3.5 6L10 11L16.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="tel:+917975443428" class="social-dot" aria-label="Call +91-7975443428" title="Call +91-7975443428">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6.4 4H8.6L9.7 7.1L8.1 8.3C8.9 9.9 10.1 11.1 11.7 11.9L12.9 10.3L16 11.4V13.6C16 14.4 15.3 15 14.5 15C9.3 14.7 5.3 10.7 5 5.5C5 4.7 5.6 4 6.4 4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/reach-mn" target="_blank" rel="noopener noreferrer" class="social-dot" aria-label="LinkedIn — reach-mn" title="LinkedIn (linkedin.com/in/reach-mn)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.06 8.22C14.28 8.22 13.34 9.19 12.88 9.92V8.5H9.5C9.54 9.48 9.5 19.5 9.5 19.5H12.88V13.36C12.88 13.02 12.9 12.69 13 12.45C13.27 11.78 13.88 11.09 14.92 11.09C16.27 11.09 16.82 12.12 16.82 13.63V19.5H20.44V13.02Z" />
+              </svg>
+            </a>
+            <a href="https://github.com/nithingowda1710" target="_blank" rel="noopener noreferrer" class="social-dot" aria-label="GitHub — nithingowda1710" title="GitHub (github.com/nithingowda1710)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23C2 16.75 4.87 20.58 8.84 21.93C9.34 22.02 9.52 21.71 9.52 21.44C9.52 21.2 9.51 20.4 9.51 19.55C7 20.03 6.35 18.92 6.15 18.35C6.04 18.06 5.55 17.16 5.12 16.92C4.77 16.73 4.27 16.26 5.11 16.25C5.9 16.24 6.47 16.99 6.66 17.3C7.57 18.87 9.02 18.43 9.6 18.16C9.69 17.49 9.95 17.04 10.24 16.78C8.02 16.52 5.69 15.64 5.69 11.73C5.69 10.62 6.08 9.7 6.72 8.99C6.62 8.73 6.27 7.67 6.82 6.25C6.82 6.25 7.66 5.98 9.57 7.3C10.37 7.07 11.22 6.96 12.07 6.96C12.92 6.96 13.77 7.07 14.57 7.3C16.48 5.97 17.32 6.25 17.32 6.25C17.87 7.67 17.52 8.73 17.42 8.99C18.06 9.7 18.45 10.61 18.45 11.73C18.45 15.65 16.11 16.52 13.88 16.78C14.25 17.1 14.57 17.72 14.57 18.69C14.57 20.07 14.56 21.18 14.56 21.44C14.56 21.71 14.74 22.03 15.25 21.93C19.14 20.57 22 16.75 22 12.23C22 6.58 17.52 2 12 2Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="glass-card stat-card">
+            <span class="stat-value" data-target="1470" data-suffix="+">1470+</span>
+            <p class="stat-label">
+              <span class="accent-dot" aria-hidden="true"></span>
+              Workforce Records Analyzed
+            </p>
+            <span class="stat-rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="glass-card stat-card">
+            <span class="stat-value" data-target="7.98" data-decimals="2">7.98</span>
+            <p class="stat-label">
+              <span class="accent-dot" aria-hidden="true"></span>
+              B.E. CSE CGPA · MVJCE
+            </p>
+            <span class="stat-rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="glass-card stat-card">
+            <span class="stat-value" data-target="10" data-suffix="+">10+</span>
+            <p class="stat-label">
+              <span class="accent-dot" aria-hidden="true"></span>
+              AI, Cloud &amp; Data Certifications
+            </p>
+            <span class="stat-rule" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="glass-card about-card">
+          <div class="about-card-head">
+            <p class="about-eyebrow">About Nithin M N</p>
+            <p class="about-location">Bangalore, India · B.E. CSE (2022–2026)</p>
+          </div>
+          <p class="about-bio">
+            Nithin M N is a <strong>Senior Officer of Technology &amp; Innovation at Learning Links Foundation</strong>, architecting hands-on innovation labs and mentoring next-generation builders across Robotics, Machine Learning, AI, Programming, AutoCAD, and 3D Printing. A Computer Science engineer with prior experience at <strong>Topper IAS Innovation Hub</strong> (Generative AI) and <strong>Vidrava Technologies</strong> (Data Analytics), he designs and ships intelligent LLM workflows, real-time computer vision systems, and high-impact BI dashboards.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Engineering Pillars & Stack -->
+    <section class="section pillars-section" id="pillars" aria-label="Engineering pillars and stack">
+      <div class="container section-inner">
+        <div class="pillars-header">
+          <h2 class="section-title section-title--md">
+            Engineering <em class="serif-accent">pillars &amp; stack</em>
+          </h2>
+          <a href="#projects" class="dark-pill-btn">
+            <span class="dark-pill-btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M5 4.5L8.5 8L5 11.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span>View Projects</span>
+          </a>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="service-card glass-card" id="pillar-01">
+            <span class="service-card__num">01</span>
+            <h3 class="service-card__title">Agentic AI<br />&amp; LLMs</h3>
+            <div class="service-card__tags">
+              <button type="button" class="service-tag" data-skill="RAG">RAG</button>
+              <button type="button" class="service-tag" data-skill="KAG">KAG</button>
+              <button type="button" class="service-tag" data-skill="MCP">MCP</button>
+              <button type="button" class="service-tag" data-skill="Agentic AI">Agentic AI</button>
+              <button type="button" class="service-tag" data-skill="A2A / Multi-Agent">A2A / Multi-Agent</button>
+              <button type="button" class="service-tag" data-skill="AI Evals & Observability">AI Evals &amp; Observability</button>
+            </div>
+            <a href="#contact" class="service-card__plus" aria-label="Connect about Agentic AI & LLMs">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card glass-card service-card--featured" id="pillar-02">
+            <span class="service-card__num">02</span>
+            <h3 class="service-card__title">AI / ML &amp;<br />Vision</h3>
+            <div class="service-card__tags">
+              <button type="button" class="service-tag" data-skill="PyTorch">PyTorch</button>
+              <button type="button" class="service-tag" data-skill="YOLOv5s">YOLOv5s</button>
+              <button type="button" class="service-tag" data-skill="EasyOCR">EasyOCR</button>
+              <button type="button" class="service-tag" data-skill="Scikit-learn">Scikit-learn</button>
+              <button type="button" class="service-tag" data-skill="Cohere API">Cohere API</button>
+              <button type="button" class="service-tag" data-skill="Claude AI">Claude AI</button>
+            </div>
+            <a href="#contact" class="service-card__plus" aria-label="Connect about AI, ML & Computer Vision">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card glass-card" id="pillar-03">
+            <span class="service-card__num">03</span>
+            <h3 class="service-card__title">Data &amp; BI<br />Analytics</h3>
+            <div class="service-card__tags">
+              <button type="button" class="service-tag" data-skill="Power BI">Power BI</button>
+              <button type="button" class="service-tag" data-skill="Tableau">Tableau</button>
+              <button type="button" class="service-tag" data-skill="SQL & Excel">SQL &amp; Excel</button>
+              <button type="button" class="service-tag" data-skill="Pandas & NumPy">Pandas &amp; NumPy</button>
+            </div>
+            <a href="#contact" class="service-card__plus" aria-label="Connect about Data & BI Analytics">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card glass-card" id="pillar-04">
+            <span class="service-card__num">04</span>
+            <h3 class="service-card__title">Stack &amp;<br />Credentials</h3>
+            <div class="service-card__tags">
+              <button type="button" class="service-tag" data-skill="React & Node.js">React &amp; Node.js</button>
+              <button type="button" class="service-tag" data-skill="Flask & MySQL">Flask &amp; MySQL</button>
+              <button type="button" class="service-tag" data-skill="LLM Guardrails">LLM Guardrails</button>
+              <button type="button" class="service-tag" data-skill="Prompt Eng.">Prompt Eng.</button>
+              <button type="button" class="service-tag" data-skill="IIT Bombay · NPTEL">IIT Bombay · NPTEL</button>
+              <button type="button" class="service-tag" data-skill="IBM · Anthropic · HubSpot" title="HubSpot Social Media Certified">IBM · Anthropic · HubSpot</button>
+            </div>
+            <a href="#contact" class="service-card__plus" aria-label="Connect about Full-Stack & Credentials">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Form & Footer -->
+    <section class="contact-section" id="contact" aria-label="Contact inquiry">
+      <div class="container contact-inner">
+        <div class="contact-hero">
+          <div class="contact-row">
+            <h2 class="contact-display">READY TO</h2>
+            <div class="connect-morph" id="connectMorph">
+              <button
+                type="button"
+                class="connect-trigger"
+                id="connectTrigger"
+                aria-expanded="false"
+                aria-controls="connectReveal"
+              >
+                <span class="connect-trigger__icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <path d="M17 3L9.2 10.8M17 3L11.8 17L9.2 10.8L3 8.2L17 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span>Let's connect</span>
+              </button>
+
+              <div class="connect-reveal" id="connectReveal" aria-label="Connection options">
+                <button type="button" class="connect-note-btn" id="writeNoteBtn">
+                  <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M12.75 2.75L15.25 5.25L6.25 14.25L3 15L3.75 11.75L12.75 2.75Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                  </svg>
+                  <span>Write a note</span>
+                </button>
+
+                <a
+                  href="https://www.linkedin.com/in/reach-mn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="connect-social-btn"
+                  data-connect-tooltip="LinkedIn"
+                  aria-label="Open LinkedIn profile"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.06 8.22C14.28 8.22 13.34 9.19 12.88 9.92V8.5H9.5C9.54 9.48 9.5 19.5 9.5 19.5H12.88V13.36C12.88 13.02 12.9 12.69 13 12.45C13.27 11.78 13.88 11.09 14.92 11.09C16.27 11.09 16.82 12.12 16.82 13.63V19.5H20.44V13.02Z" />
+                  </svg>
+                </a>
+
+                <a
+                  href="https://github.com/nithingowda1710"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="connect-social-btn"
+                  data-connect-tooltip="GitHub"
+                  aria-label="Open GitHub profile"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.23C2 16.75 4.87 20.58 8.84 21.93C9.34 22.02 9.52 21.71 9.52 21.44C9.52 21.2 9.51 20.4 9.51 19.55C7 20.03 6.35 18.92 6.15 18.35C6.04 18.06 5.55 17.16 5.12 16.92C4.77 16.73 4.27 16.26 5.11 16.25C5.9 16.24 6.47 16.99 6.66 17.3C7.57 18.87 9.02 18.43 9.6 18.16C9.69 17.49 9.95 17.04 10.24 16.78C8.02 16.52 5.69 15.64 5.69 11.73C5.69 10.62 6.08 9.7 6.72 8.99C6.62 8.73 6.27 7.67 6.82 6.25C6.82 6.25 7.66 5.98 9.57 7.3C10.37 7.07 11.22 6.96 12.07 6.96C12.92 6.96 13.77 7.07 14.57 7.3C16.48 5.97 17.32 6.25 17.32 6.25C17.87 7.67 17.52 8.73 17.42 8.99C18.06 9.7 18.45 10.61 18.45 11.73C18.45 15.65 16.11 16.52 13.88 16.78C14.25 17.1 14.57 17.72 14.57 18.69C14.57 20.07 14.56 21.18 14.56 21.44C14.56 21.71 14.74 22.03 15.25 21.93C19.14 20.57 22 16.75 22 12.23C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-display contact-display--grow" aria-hidden="true">BUILD</span>
+            <p class="contact-subdisplay">
+              <span class="contact-amp">&amp;</span> SHIP REAL <em class="serif-accent">IMPACT?</em>
+            </p>
+          </div>
+        </div>
+
+        <form class="inquiry-form glass-card" id="inquiryForm" novalidate>
+          <input type="checkbox" name="botcheck" class="botcheck-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="inquiry-grid">
+            <label class="field">
+              <span class="field-label">YOUR NAME*</span>
+              <input
+                type="text"
+                name="name"
+                class="field-input"
+                placeholder="Your full name"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span class="field-label">YOUR NUMBER*</span>
+              <input
+                type="tel"
+                name="phone"
+                class="field-input"
+                placeholder="+91 XXXXX XXXXX"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span class="field-label">YOUR EMAIL*</span>
+              <input
+                type="email"
+                name="email"
+                class="field-input"
+                placeholder="you@company.com"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span class="field-label">ORGANIZATION / COMPANY</span>
+              <input
+                type="text"
+                name="organization"
+                class="field-input"
+                placeholder="Company, startup, or foundation"
+              />
+            </label>
+
+            <label class="field">
+              <span class="field-label">OPPORTUNITY TYPE</span>
+              <div class="select-wrap">
+                <select name="opportunity" class="field-select">
+                  <option value="">Select opportunity type</option>
+                  <option value="Full-Time AI/ML Role">Full-Time AI/ML Role</option>
+                  <option value="Technology & Innovation Consulting">Technology &amp; Innovation Consulting</option>
+                  <option value="Data Analytics Project">Data Analytics Project</option>
+                  <option value="Research / Collaboration">Research / Collaboration</option>
+                  <option value="Workshop / Speaking">Workshop / Speaking</option>
+                  <option value="Other">Other</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </label>
+
+            <label class="field">
+              <span class="field-label">PRIMARY FOCUS AREA</span>
+              <div class="select-wrap">
+                <select name="focus" class="field-select">
+                  <option value="">Select focus area</option>
+                  <option value="Generative AI & LLM Apps">Generative AI &amp; LLM Apps</option>
+                  <option value="Computer Vision & NLP">Computer Vision &amp; NLP</option>
+                  <option value="Data Analytics & Power BI">Data Analytics &amp; Power BI</option>
+                  <option value="Full-Stack AI Systems">Full-Stack AI Web Systems</option>
+                  <option value="Other">Other</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </label>
+
+            <label class="field">
+              <span class="field-label">TIMELINE</span>
+              <div class="select-wrap">
+                <select name="timeline" class="field-select">
+                  <option value="">Select timeline</option>
+                  <option value="Immediate">Immediate</option>
+                  <option value="Within 1 month">Within 1 month</option>
+                  <option value="1-3 months">1-3 months</option>
+                  <option value="Flexible / Exploring">Flexible / Exploring</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </label>
+
+            <label class="field">
+              <span class="field-label">PREFERRED CONTACT METHOD</span>
+              <div class="select-wrap">
+                <select name="contactMethod" class="field-select">
+                  <option value="">Select contact method</option>
+                  <option value="Email">Email (mnnithin388@gmail.com)</option>
+                  <option value="Phone">Phone (+91-7975443428)</option>
+                  <option value="Video Call">Video Call</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </label>
+          </div>
+
+          <div class="inquiry-actions">
+            <button type="submit" class="pill-btn pill-btn--accent inquiry-submit">
+              <span class="pill-btn__label">Send Message</span>
+              <span class="pill-btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <p class="inquiry-status" id="inquiryStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-bar">
+      <p class="footer-copy">© 2026 Nithin M N · Bangalore, India</p>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="mailto:mnnithin388@gmail.com">mnnithin388@gmail.com</a>
+        <a href="tel:+917975443428">+91-7975443428</a>
+        <a href="https://www.linkedin.com/in/reach-mn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nithingowda1710" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="project-modal glass-card">
+      <button type="button" class="modal-close" id="closeProjectBtn" aria-label="Close project case study">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="project-modal__grid">
+        <div class="project-modal__media">
+          <img id="projectModalImg" src="" alt="" />
+        </div>
+
+        <div class="project-modal__body">
+          <p class="section-eyebrow" id="projectModalKicker"></p>
+          <h3 class="project-modal__title" id="projectModalTitle"></h3>
+
+          <div class="case-block">
+            <h4 class="case-heading">Problem</h4>
+            <p class="case-text" id="projectModalProblem"></p>
+          </div>
+
+          <div class="case-block">
+            <h4 class="case-heading">Architecture &amp; Stack</h4>
+            <p class="case-text" id="projectModalArch"></p>
+            <div class="project-modal__tags" id="projectModalTags"></div>
+          </div>
+
+          <div class="case-block">
+            <h4 class="case-heading">Key Impact</h4>
+            <p class="case-text" id="projectModalImpact"></p>
+          </div>
+
+          <div class="project-modal__actions" id="projectModalActions"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Experience & Credential Brief Modal -->
+  <div class="modal-backdrop exp-backdrop" id="experienceModal" role="dialog" aria-modal="true" aria-labelledby="expModalRole" hidden>
+    <div class="exp-modal">
+      <button type="button" class="modal-close" id="closeExpBtn" aria-label="Close experience brief">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="exp-modal__body">
+        <span class="exp-badge" id="expModalBadge"></span>
+        <p class="exp-org" id="expModalOrg"></p>
+        <h3 class="exp-role" id="expModalRole"></h3>
+        <p class="exp-duration" id="expModalDuration"></p>
+        <ul class="exp-highlights" id="expModalHighlights"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skill / Credential Brief Modal -->
+  <div class="modal-backdrop" id="credentialModal" role="dialog" aria-modal="true" aria-labelledby="credModalSkill" hidden>
+    <div class="credential-modal">
+      <button type="button" class="modal-close" id="closeCredBtn" aria-label="Close credential brief">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="cred-modal__head">
+        <p class="section-eyebrow cred-modal__eyebrow" id="credModalSkill"></p>
+        <div class="cred-tabs" id="credTabs" hidden>
+          <button type="button" class="cred-nav-btn" id="credPrevBtn" aria-label="Previous credential">‹ Prev</button>
+          <span class="cred-counter" id="credCounter"></span>
+          <button type="button" class="cred-nav-btn" id="credNextBtn" aria-label="Next credential">Next ›</button>
+        </div>
+      </div>
+
+      <div class="cred-card-body" id="credCardBody"></div>
+    </div>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal-backdrop cert-modal" id="certModal" role="dialog" aria-modal="true" aria-label="Publication Certificate" hidden>
+    <button type="button" class="modal-close modal-close--corner" id="closeCertBtn" aria-label="Close certificate preview">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      </svg>
+    </button>
+    <img
+      src="assets/navisonic-certificate.jpg"
+      alt="Journal of Technology Certificate of Publication for Navisonic — Paper ID JOT-8475"
+      class="cert-modal__img"
+    />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
